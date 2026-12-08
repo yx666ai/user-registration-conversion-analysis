@@ -1,0 +1,7 @@
+channel,early_state,registered_users,retained_users,w1_retention
+organic,activated_24h,943,387,0.41039236479321317
+organic,not_activated_24h,330,147,0.44545454545454544
+search,activated_24h,939,258,0.2747603833865815
+search,not_activated_24h,335,101,0.30149253731343284
+social,activated_24h,983,176,0.1790437436419125
+social,not_activated_24h,300,53,0.17666666666666667

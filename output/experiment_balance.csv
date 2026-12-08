@@ -1,0 +1,7 @@
+variant,channel,users,channel_share,pre_click_seconds
+control,organic,109,0.30532212885154064,120.0
+control,search,118,0.33053221288515405,120.0
+control,social,130,0.3641456582633053,120.0
+treatment,organic,107,0.33647798742138363,120.0
+treatment,search,117,0.36792452830188677,120.0
+treatment,social,94,0.29559748427672955,120.0

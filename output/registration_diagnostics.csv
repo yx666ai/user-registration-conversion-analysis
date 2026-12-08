@@ -1,0 +1,5 @@
+device,app_version,click_users,request_users,verified_users,registered_users,request_to_verify,error_users,timeout_users,timeout_share_of_errors,retry_users,retry_recovered_users,verify_p50_seconds,verify_p90_seconds,register_p90_seconds
+Android,v1,1045,955,891,850,0.9329842931937172,93,21,0.22580645161290322,30,29,18.0,29.0,51.10000000000002
+Android,v2,3127,2826,1628,1566,0.5760792639773531,1437,1197,0.8329853862212944,453,239,72.0,166.0,189.0
+iOS,v1,448,395,374,356,0.9468354430379747,33,8,0.24242424242424243,12,12,18.0,29.0,52.0
+iOS,v2,1288,1169,1092,1058,0.9341317365269461,104,26,0.25,32,27,18.0,28.0,51.0

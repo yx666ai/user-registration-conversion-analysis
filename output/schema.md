@@ -1,0 +1,14 @@
+|字段|类型|
+|---|---|
+|event_id|VARCHAR|
+|user_id|VARCHAR|
+|event_name|VARCHAR|
+|event_time|TIMESTAMP|
+|device|VARCHAR|
+|channel|VARCHAR|
+|app_version|VARCHAR|
+|session_id|VARCHAR|
+|attempt_id|VARCHAR|
+|error_code|VARCHAR|
+|experiment_id|VARCHAR|
+|variant|VARCHAR|

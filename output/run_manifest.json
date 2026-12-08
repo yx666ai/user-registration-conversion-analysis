@@ -1,0 +1,22 @@
+{
+  "duckdb_version": "1.4.3",
+  "input_sha256": "1deb6cdd826aa615c402bfebd77dde6e57d568f9f5ab64dca1e212998de87208",
+  "sql_sha256": {
+    "00_config.sql": "a9bd2701701b27745718e7b4da6f91eb1afe722beb14e65bf367815e28008dbe",
+    "01_import.sql": "3162c5d18b49416023e41073e52956ad2a42d9553b7b4b9c1e162475ed827414",
+    "02_funnel.sql": "db47e97b31e601946685a48dc326b3f6e935401414c2b441dc1b09b4a8beee06",
+    "03_retention.sql": "1ff97304d14f8353fd2072206d490eca8a87a6708266e681a40a0f945c31ed3b",
+    "04_registration_diagnosis.sql": "b5371da229ad3de8682b972b6c6bd6b0ed58082103d3fba2b7c62265831ad580",
+    "05_mix_decomposition.sql": "67cde2d22156d76febf19011d1532b7defdb5e25b1a78073dd130d1cbb3bb318",
+    "06_experiment.sql": "da2e1ee35cf2d6661be155b00860785927f51ca337e5fc1c53f406c651a7a652",
+    "07_quality_bridge.sql": "dda72bf4e1bc2f40c8589f5f7316321d224235f20a06f553ad5c0f162454e7d2",
+    "08_assertions.sql": "270ae026496daee416c2c3d65404a8e6d345075a776f6e2025afe474e5a5c47b"
+  },
+  "script_sha256": {
+    "build_report.py": "a88621a7fb4d512c67a5bdf0432847b297fb114f00285b93821073ad2fbb7f52",
+    "generate_demo_data.py": "423e7a1d58a3052925695000468ebd461a477feb2bc5b3c813ffe4d15991b9df",
+    "run_analysis.py": "b099913b8d5e20b5f7d3fffa00fc0e1d86941d5b1cfa4afa1addb7a3d0739c5c",
+    "significance.py": "5fd653a5fd55a05df444f652d617be9097ec2f6df0f1116bdc0f57d5ea54317e"
+  },
+  "config": "(datetime.datetime(2025, 1, 1, 0, 0), datetime.datetime(2025, 1, 1, 0, 0), datetime.datetime(2025, 7, 1, 0, 0), datetime.datetime(2025, 1, 1, 0, 0), datetime.datetime(2025, 3, 1, 0, 0), datetime.datetime(2025, 5, 1, 0, 0), 'android_registration_v2', datetime.datetime(2025, 6, 1, 0, 0), datetime.datetime(2025, 6, 15, 0, 0))"
+}
