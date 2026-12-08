@@ -6,3 +6,5 @@ output/*.duckdb*
 .env.*
 .DS_Store
 Thumbs.db
+data/events.csv
+data/events.csv.gz

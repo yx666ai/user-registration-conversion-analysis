@@ -21,7 +21,7 @@ python -m venv .venv
 
 运行结果：`output/behavior.duckdb`、18个指标/审计 CSV、`significance.csv`、Schema、版本哈希和自动更新的 `analysis_report.md`。执行器会覆盖同名结果；SQL 计算在事务中执行，失败回滚，不改原始 CSV。
 
-随附CSV可直接运行。重建演示数据会覆盖它：
+随附完整数据以 gzip 分片保存在 `data/events.csv.gz.parts/`；首次运行会自动重组、解压为 `data/events.csv` 并核对数据哈希，再执行分析。重建演示数据会覆盖解压后的 CSV：
 
 ```powershell
 .\.venv\Scripts\python.exe scripts/generate_demo_data.py --force

@@ -6,5 +6,6 @@
   "observation_end_exclusive": "2025-07-01 00:00:00",
   "source": "independent_synthetic_events_v2",
   "mechanism": "设备占比和版本占比随月份变化；Android v2 验证成功概率较低；实验改善验证流程",
-  "claim_boundary": "演示机制与方法验证，不是真实产品成果；不根据显著性重抽样"
+  "claim_boundary": "演示机制与方法验证，不是真实产品成果；不根据显著性重抽样",
+  "input_sha256": "1deb6cdd826aa615c402bfebd77dde6e57d568f9f5ab64dca1e212998de87208"
 }

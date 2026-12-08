@@ -1,5 +1,6 @@
 """只依赖DuckDB的本地执行器；指标计算集中在SQL，报告数字自动读取结果。"""
 import csv
+import gzip
 import hashlib
 import json
 import os
@@ -18,6 +19,17 @@ TABLES=['data_quality_summary','funnel_summary','weekly_retention','monthly_rete
 def main():
     os.chdir(ROOT)
     Path('output').mkdir(exist_ok=True)
+    archive = Path('data/events.csv.gz')
+    parts = sorted(Path('data/events.csv.gz.parts').glob('part-*'))
+    if not Path('data/events.csv').exists() and (archive.exists() or parts):
+        compressed = archive.read_bytes() if archive.exists() else b''.join(p.read_bytes() for p in parts)
+        raw = gzip.decompress(compressed)
+        manifest = json.loads(Path('data/events.manifest.json').read_text(encoding='utf-8'))
+        expected = manifest['input_sha256']
+        if hashlib.sha256(raw).hexdigest() != expected:
+            raise ValueError('随附数据解压后哈希不匹配，请重新下载仓库。')
+        Path('data/events.csv').write_bytes(raw)
+        print('Unpacked bundled compressed data -> data/events.csv')
     if not Path('data/events.csv').exists():
         raise SystemExit('请先准备CSV或运行 scripts/generate_demo_data.py')
     con=duckdb.connect('output/behavior.duckdb')
